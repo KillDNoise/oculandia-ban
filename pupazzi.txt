@@ -1,0 +1,37 @@
+# OCULANDIA - PUPAZZI NELLO ZAINO
+# Sotto ogni titolo scrivi un nome VRChat per riga, come appare sopra la testa (maiuscole e minuscole non contano).
+# Per togliere un pupazzo cancella la riga. Non cambiare i titoli tra parentesi [ ].
+# Le righe che iniziano con # vengono ignorate. Dopo "Commit changes" la villa si aggiorna entro una decina di minuti.
+
+[PANDA D'ORO]
+
+[GATTO D'ORO]
+KillDNoise
+I Scarlett I
+Stregatta
+oreo05
+ItsYunoGxsai
+
+[SQUALO D'ORO]
+KillDNoise
+к๏к๏ ʕ·ᴥ·ʔ
+Stregatta
+oreo05
+I Scarlett I
+ItsYunoGxsai
+
+[CONIGLIO D'ORO]
+
+[ORSETTO D'ORO]
+
+[PINGUINO D'ORO]
+
+[PULCINO D'ORO]
+
+[PUPAZZO V]
+「 MAXINE 」
+KillDNoise
+
+[MERENDINE]
+KillDNoise
+dilandog66
