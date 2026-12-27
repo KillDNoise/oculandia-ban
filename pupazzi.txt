@@ -4,7 +4,6 @@
 # Le righe che iniziano con # vengono ignorate. Dopo "Commit changes" la villa si aggiorna entro una decina di minuti.
 
 [PANDA D'ORO]
-Bergaz
 
 [GATTO D'ORO]
 KillDNoise
